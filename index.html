@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Website Đặt Tour Du Lịch Online</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <header>
+            <div class="container header-content">
+                <div class="logo">
+                    <h1><i class="fa-solid fa-earth-americas"></i> TRAVEL
+                        LOGO</h1>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Tìm kiếm tour...">
+                    <button><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+                <form class="login-form" id="loginForm">
+                    <div>
+                        <input type="email" placeholder="Email" required>
+                        <input type="password" placeholder="Password" required>
+                        <br>
+                        <label><input type="checkbox"> Lưu đăng nhập</label>
+                    </div>
+                    <div class="radios">
+                        <label><input type="radio" name="userType"
+                                value="khachhang" checked> Khách hàng</label>
+                        <label><input type="radio" name="userType"
+                                value="daily"> Đại lý</label>
+                    </div>
+                    <button type="submit" class="btn-signin">Sign In</button>
+                </form>
+            </div>
+        </header>
+
+        <nav>
+            <div class="container">
+                <ul>
+                    <li><a href="#"><i class="fa-solid fa-house"></i>
+                            Home</a></li>
+                    <li>
+                        <a href="#">Danh mục tour <i
+                                class="fa-solid fa-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Tour Đà Nẵng</a></li>
+                            <li><a href="#">Tour Đà Lạt</a></li>
+                            <li><a href="#">Tour Phú Quốc</a></li>
+                            <li><a href="#">Tour Hạ Long</a></li>
+                            <li><a href="#">Tour Nha Trang</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Khuyến mại</a></li>
+                    <li><a href="#">Ý kiến phản hồi</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="banner"></div>
+
+        <main class="container">
+            <section id="home">
+                <h2 class="section-title">Giới thiệu website</h2>
+                <div class="intro-grid">
+                    <div class="intro-item">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        <h3>Lịch sử công ty</h3>
+                        <p>Hơn 10 năm kinh nghiệm tổ chức các tour du lịch trong
+                            và ngoài nước.</p>
+                    </div>
+                    <div class="intro-item">
+                        <i class="fa-solid fa-plane"></i>
+                        <h3>Dịch vụ du lịch</h3>
+                        <p>Cung cấp đa dạng các gói tour, vé máy bay, khách sạn
+                            và dịch vụ visa.</p>
+                    </div>
+                    <div class="intro-item">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <h3>Định hướng phát triển</h3>
+                        <p>Trở thành đơn vị lữ hành hàng đầu, mang lại trải
+                            nghiệm tốt nhất cho khách hàng.</p>
+                    </div>
+                </div>
+
+                <h2 class="section-title">Bảng thống kê doanh thu</h2>
+                <p style="text-align:center; margin-bottom: 20px;">Hiển thị bảng
+                    doanh thu Tour du lịch trong 5 năm gần nhất.</p>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>STT</th>
+                                <th>Tour du lịch</th>
+                                <th>2021</th>
+                                <th>2022</th>
+                                <th>2023</th>
+                                <th>2024</th>
+                                <th>2025</th>
+                                <th>Tổng doanh thu</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Tour Đà Nẵng</td>
+                                <td>120 triệu</td>
+                                <td>150 triệu</td>
+                                <td>200 triệu</td>
+                                <td>250 triệu</td>
+                                <td>320 triệu</td>
+                                <td><strong>1.040 triệu</strong></td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Tour Đà Lạt</td>
+                                <td>100 triệu</td>
+                                <td>130 triệu</td>
+                                <td>180 triệu</td>
+                                <td>220 triệu</td>
+                                <td>280 triệu</td>
+                                <td><strong>910 triệu</strong></td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Tour Phú Quốc</td>
+                                <td>150 triệu</td>
+                                <td>190 triệu</td>
+                                <td>240 triệu</td>
+                                <td>300 triệu</td>
+                                <td>380 triệu</td>
+                                <td><strong>1.260 triệu</strong></td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>Tour Hạ Long</td>
+                                <td>90 triệu</td>
+                                <td>120 triệu</td>
+                                <td>160 triệu</td>
+                                <td>210 triệu</td>
+                                <td>260 triệu</td>
+                                <td><strong>840 triệu</strong></td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>Tour Nha Trang</td>
+                                <td>110 triệu</td>
+                                <td>145 triệu</td>
+                                <td>190 triệu</td>
+                                <td>240 triệu</td>
+                                <td>310 triệu</td>
+                                <td><strong>995 triệu</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="featured">
+                <h2 class="section-title">Tour Nổi Bật</h2>
+
+                <div class="featured-tour">
+                    <img
+                        src="./img/hinh-2.jfif"
+                        alt="Tour Nổi Bật">
+                    <div class="tour-info">
+                        <h3>Khám Phá Biển Đảo Phú Quốc</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> <strong>Địa
+                                điểm:</strong> Phú Quốc, Kiên Giang</p>
+                        <p><i class="fa-regular fa-clock"></i> <strong>Thời
+                                gian:</strong> 3 Ngày 2 Đêm</p>
+                        <p><i class="fa-solid fa-tag"></i> <strong>Giá
+                                tour:</strong> 3.500.000 VNĐ</p>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            (4.5/5)
+                        </div>
+                        <button class="btn-book">Đặt tour
+                            ngay</button>
+                    </div>
+                </div>
+
+                <div class="related-tours">
+                    <img
+                        src="./img/hinh-3.jfif"
+                        alt="Related Tour 1">
+                    <img
+                        src="./img/hinh-4.jfif"
+                        alt="Related Tour 2">
+                    <img
+                        src="./img/hinh-5.jfif"
+                        alt="Related Tour 3">
+                    <img
+                        src="./img/hinh-6.jfif"
+                        alt="Related Tour 4">
+                    <img
+                        src="./img/hinh-7.jfif"
+                        alt="Related Tour 5">
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="container footer-grid">
+                <div class="footer-col">
+                    <h4>Thông tin công ty</h4>
+                    <p>Công Ty Cổ Phần Du Lịch XYZ</p>
+                    <p>Địa chỉ: 123 Đường ABC, Quận X, TP.HCM</p>
+                    <p>Mã số thuế: 0123456789</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Liên hệ</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-phone"></i> Hotline: 1900
+                            1234</li>
+                        <li><i class="fa-solid fa-envelope"></i> Email:
+                            info@travelxyz.com</li>
+                        <li><i class="fa-brands fa-facebook"></i> <a
+                                href="#">Fanpage Facebook</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Hình thức thanh toán</h4>
+                    <ul>
+                        <li>Thanh toán tiền mặt</li>
+                        <li>Chuyển khoản ngân hàng</li>
+                        <li>Thanh toán qua thẻ tín dụng (Visa, MasterCard)</li>
+                    </ul>
+                </div>
+                <div class="footer-col map">
+                    <h4>Google Map</h4>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.3252461974867!2d106.6948512152604!3d10.786382261956557!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f3478950bb9%3A0x6b40656a8d799014!2sH%E1%BB%93%20Ch%C3%AD%20Minh!5e0!3m2!1svi!2s!4v1620000000000!5m2!1svi!2s"
+                        loading="lazy"></iframe>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Bản quyền thuộc về Công ty Du lịch XYZ. Thiết kế
+                    theo yêu cầu đề bài.</p>
+            </div>
+        </footer>
+    </body>
+</html>

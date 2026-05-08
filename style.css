@@ -1,0 +1,335 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f7f6;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+/* 1. HEADER */
+header {
+    background: #fff;
+    padding: 15px 0;
+    border-bottom: 2px solid #0056b3;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    color: #0056b3;
+    font-size: 24px;
+}
+
+.search-bar {
+    display: flex;
+}
+
+.search-bar input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+}
+
+.search-bar button {
+    padding: 8px 15px;
+    background: #0056b3;
+    color: #fff;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.login-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.login-form input[type="email"],
+.login-form input[type="password"] {
+    padding: 5px;
+    width: 120px;
+    border: 1px solid #ccc;
+}
+
+.login-form .radios {
+    display: flex;
+    flex-direction: column;
+}
+
+.btn-signin {
+    padding: 6px 15px;
+    background: #ff5722;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* 2. MENU WEBSITE */
+nav {
+    background: #0056b3;
+    color: #fff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 20px;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover {
+    background: #003d82;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    min-width: 200px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+}
+
+.dropdown-menu li {
+    width: 100%;
+}
+
+.dropdown-menu li a {
+    color: #333;
+    padding: 10px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+nav ul li:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu li a:hover {
+    background: #f4f4f4;
+    color: #ff5722;
+    /* Hover đổi màu */
+}
+
+/* Banner Quảng Cáo */
+.banner {
+    background: url('./img/aab29679-09d1-49f4-859f-2436e1a2b03b.jfif') no-repeat center center/cover;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+}
+
+/* 3. HOME PAGE */
+.section-title {
+    text-align: center;
+    margin: 40px 0 20px;
+    color: #0056b3;
+    text-transform: uppercase;
+}
+
+/* Giới thiệu website */
+.intro-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.intro-item {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.intro-item i {
+    font-size: 30px;
+    color: #ff5722;
+    margin-bottom: 10px;
+}
+
+/* Bảng thống kê doanh thu */
+.table-container {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+table th {
+    background-color: #f2e6d9;
+    /* Màu nền tiêu đề bảng giống hình */
+    color: #333;
+    font-weight: bold;
+}
+
+table tr:hover {
+    background-color: #f9f9f9;
+    /* Hover đổi màu dòng */
+    cursor: pointer;
+}
+
+/* 4. TOUR NỔI BẬT */
+.featured-tour {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.featured-tour img {
+    width: 400px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.tour-info h3 {
+    color: #0056b3;
+    margin-bottom: 10px;
+}
+
+.tour-info p {
+    margin-bottom: 8px;
+}
+
+.stars {
+    color: #ffc107;
+    margin-bottom: 15px;
+}
+
+.btn-book {
+    padding: 10px 20px;
+    background: #ff5722;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    display: inline-block;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-book:hover {
+    background: #e64a19;
+}
+
+/* Hình ảnh 5 tour liên quan */
+.related-tours {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.related-tours img {
+    width: calc(20% - 8px);
+    height: 120px;
+    object-fit: cover;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.related-tours img:hover {
+    transform: scale(1.05);
+}
+
+/* 5. FOOTER */
+footer {
+    background: #222;
+    color: #ccc;
+    padding: 40px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-col h4 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-col a:hover {
+    color: #ff5722;
+}
+
+.map iframe {
+    width: 100%;
+    height: 150px;
+    border: none;
+    border-radius: 4px;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    margin-top: 20px;
+}
